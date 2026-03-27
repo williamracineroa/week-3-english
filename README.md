@@ -1,6 +1,7 @@
+
 # Daily Team Status - Python Project
 
-## 📌 Description
+## Description
 
 This project is a simple Python script.
 It helps to save and read daily obstacles from a text file.
@@ -9,24 +10,24 @@ The file name is `database.txt`.
 
 ---
 
-## ⚙️ How to Run
+##  How to Run
 
 1. Open the terminal
 2. Go to the project folder:
 
-```
+
 cd week3_project
-```
+
 
 3. Run the script:
 
-```
+
 python persistence_log.py
-```
 
----
 
-## 🧩 Features
+
+
+##  Features
 
 * Add a daily obstacle
 * Save data in a file (persistence)
@@ -35,7 +36,7 @@ python persistence_log.py
 
 ---
 
-## 📝 How It Works
+##  How It Works
 
 * The program shows a menu
 * You choose an option (1, 2, 3, or 4)
@@ -46,17 +47,15 @@ python persistence_log.py
 
 ---
 
-## 📂 Files
+##  Files
 
 * `persistence_log.py` → Main script
 * `database.txt` → Stores data
 
 ---
 
-## 💬 Notes
+##  Notes
 
 * The program uses simple file handling
 * Data is saved line by line
 * If the file does not exist, the program shows an error
-
-
